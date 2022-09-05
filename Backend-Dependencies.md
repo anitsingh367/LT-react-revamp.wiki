@@ -1,1 +1,2 @@
-Welcome to the LT-react-revamp wiki!
+- For **Event Details** we need the status key in the objects and the objects should be sorted in ascending order with Live event first and finished event last.
+- For **Video Section** we need youtube videos on the channel with the provision of filtering, searching and 
